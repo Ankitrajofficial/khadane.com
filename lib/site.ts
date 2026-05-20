@@ -32,7 +32,7 @@ export const SITE = {
   alliedVarieties: 9,
   formatCount: 14,
   quarryCount: '100+',
-  workforceCount: '1,200+',
+  workforceCount: '500+',
   annualOutput: 'Over 2 million sq.m',
   bijoliaBeltYears: 854,
 

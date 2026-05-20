@@ -329,7 +329,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: 'GAL-029',
     category: 'belt-film',
     title: 'K-003 · The Workforce',
-    caption: '1,200+ workforce. Three units. One direction.',
+    caption: '500+ workforce. Three units. One direction.',
     layoutHint: 'wide',
     placeholderVariant: 'yard',
     swapPath: '/img/gallery/belt-film/k-003-workforce.jpg',
