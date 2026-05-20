@@ -5,6 +5,7 @@ import { VARIETIES, getOwnedVarieties, getAlliedVarieties } from '@/lib/varietie
 import { FORMATS } from '@/lib/formats'
 import RevealOnScroll from '@/components/RevealOnScroll'
 import HeroWordRise from '@/components/HeroWordRise'
+import HeroVideo from '@/components/HeroVideo'
 import PlaceholderImage from '@/components/PlaceholderImage'
 import Marquee from '@/components/Marquee'
 import BrandWhisper from '@/components/BrandWhisper'
@@ -34,18 +35,10 @@ export default function HomePage() {
             className="w-full h-full"
             showCaption={false}
           />
-          <video
-            className="absolute inset-0 h-full w-full object-cover"
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
+          <HeroVideo
+            src="https://github.com/Ankitrajofficial/sandstone_mlswebsite/releases/download/v1.0-assets/Mines01.mp4"
             poster="/img/hero-quarry-face.jpg"
-            aria-hidden="true"
-          >
-            <source src="https://github.com/Ankitrajofficial/sandstone_mlswebsite/releases/download/v1.0-assets/Mines01.mp4" type="video/mp4" />
-          </video>
+          />
           {/* Top scrim */}
           <div className="absolute inset-x-0 top-0 h-1/3 bg-gradient-to-b from-obsidian/70 via-obsidian/40 to-transparent" />
           {/* Bottom scrim */}
